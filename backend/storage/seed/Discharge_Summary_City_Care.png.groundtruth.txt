@@ -1,0 +1,18 @@
+#legibility: 0.93
+CITY CARE CLINIC
+DISCHARGE SUMMARY
+Date: 29/07/2026
+Patient: Ganesan Murugan, 78 / M
+Consultant: Dr. Meera Raghavan, General Medicine
+
+Admitted with breathlessness and cough for 4 days.
+Known COPD and osteoarthritis.
+
+Treatment given: nebulisation, oral steroids, oxygen support.
+Discharge medication:
+1. Salbutamol inhaler  twice daily
+2. Paracetamol 500 mg  when required
+3. Vitamin D3 60000 IU  once weekly
+
+Advised: avoid dust exposure, breathing exercises daily.
+Review after 3 weeks.
