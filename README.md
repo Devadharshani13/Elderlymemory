@@ -8,7 +8,11 @@ Elder Health Memory combines a web-based care platform with an ESP32-S3 reminder
 > **Software Link:** https://elder-health-memory-99f49.web.app/login
 
 ---
+![image_alt](https://github.com/Devadharshani13/Elderlymemory/blob/main/ss%20of%203%20dashboard/patient.png?raw=true)
+![image_alt](https://github.com/Devadharshani13/Elderlymemory/blob/main/ss%20of%203%20dashboard/Caretaker.png?raw=true)
+![image_alt](https://github.com/Devadharshani13/Elderlymemory/blob/main/ss%20of%203%20dashboard/Guardian.png?raw=true)
 
+---
 ## Contents
 
 - [Key features](#key-features)
